@@ -1,0 +1,28 @@
+/* Importa uma fonte punk estilosa do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Staatliches&family=Share+Tech+Mono&display=swap');
+
+/* Fundo e layout principal */
+body {
+  margin: 0;
+  padding: 0;
+  background: url('https://ovaciones.com/wp-content/uploads/2024/07/Ovaciones-5.webp') center fixed;
+  color: #f0f0f0;
+  font-family: 'Share Tech Mono', monospace;
+  text-align: center;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: brightness(0.7) contrast(1.2);
+}
+
+input {
+  padding: 10px;
+  font-size: 1rem;
+  border: 2px solid #000000;
+  border-radius: 5px;
+  background: rgba(169, 230, 28, 0.5);
+  color: #00ffea;
+}
+
